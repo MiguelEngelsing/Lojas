@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Minha Loja: materiais escolares e acessórios, com carrinho e desconto de 5% no Pix.">
+  <title>Minha Loja</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛒</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <header>
+    <h1>Minha Loja</h1>
+  </header>
+
+  <main class="conteudo">
+
+    <section aria-labelledby="titulo-produtos">
+      <h2 id="titulo-produtos">Painel de Produtos</h2>
+      <label for="busca" class="so-leitor">Buscar produto pelo nome</label>
+      <input type="search" id="busca" placeholder="Buscar produto pelo nome" autocomplete="off">
+      <div id="lista-produtos"></div>
+      <p id="sem-resultado" class="vazio" hidden>Nenhum produto encontrado. Tente outro nome.</p>
+    </section>
+
+    <aside id="carrinho" aria-labelledby="titulo-carrinho">
+      <h2 id="titulo-carrinho">Carrinho</h2>
+
+      <p id="carrinho-vazio" class="vazio">Seu carrinho está vazio.</p>
+      <ul id="itens-carrinho"></ul>
+
+      <div class="totais">
+        <div>Subtotal: <span id="subtotal">R$ 0,00</span></div>
+        <div>Desconto: <span id="desconto">R$ 0,00</span></div>
+        <div class="total-final">Total: <span id="total">R$ 0,00</span></div>
+        <div id="parcelas" class="parcelas"></div>
+      </div>
+
+      <label for="pagamento">Forma de pagamento</label>
+      <select id="pagamento" disabled>
+        <option value="">Escolha uma opção</option>
+        <option value="pix">Pix (5% de desconto)</option>
+        <option value="cartao">Cartão de crédito (até 3x sem juros)</option>
+        <option value="boleto">Boleto</option>
+      </select>
+
+      <button id="finalizar" class="botao" disabled>Finalizar compra</button>
+      <p id="mensagem" class="mensagem" role="status" aria-live="polite"></p>
+    </aside>
+
+  </main>
+
+  <footer>
+    <p>Projeto de estudo • Minha Loja</p>
+  </footer>
+
+</body>
+</html>
